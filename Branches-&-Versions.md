@@ -7,6 +7,7 @@
 > Anyways, this is a master branch and it will have bugs...
 
 Branches: 
+
 * master: will always point to the most current version of the Bundle (following symfony/symfony/master and twitter/bootstrap/master) 
 * v2.x_sf2.0: follows symfony2.0 branch (symfony/symfony/2.0) and twitter/bootstrap/master
 * v1.x: follows symfony2.0 branch (symfony/symfony/2.0) and uses twitter/bootstrap/v1.4.0
