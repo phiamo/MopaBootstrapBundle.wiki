@@ -27,11 +27,11 @@ We propose that you do it like we did in the [MopaBootstrapSandboxBundle](https:
 ```
 
 Now we have the problem that assetic only checks the file included in you template ... 
-Until there is a solution in assetic there is a patched version, which also checks all imported files:
+Until there is a solution in assetic, there is a patched version taking care of less files and which also checks all imported files,
 
 https://github.com/phiamo/assetic/tree/asset-dependency-check
 
-make sure you include the correct branch in you composer.json:
+Include this in your composer.json to use it instead of assetic-master:
 
 ```json
 {
