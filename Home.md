@@ -3,8 +3,8 @@ Welcome to the MopaBootstrapBundle wiki!
 For branching Strategy please consult: [Branches & Versions](Branches-&-Versions)
 
 
-Quickstart Solutions
---------------------
+Less Solutions
+--------------
 
 A known problem is howto integrate your own less files:
 
